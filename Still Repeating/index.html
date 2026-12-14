@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STILL REPEATING - Pop-Punk History E-Zine</title>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Main zine container -->
+  <div class="zineWrapper">
+
+    <!-- Header and nav bar -->
+    <header class="siteHeader">
+      <p class="issueMeta">ISSUE #01 // EST. 1994 // XEROXED AT KINKO'S</p>
+      <h1 class="siteTitle">STILL REPEATING</h1>
+      <p class="siteSubtitle">An Interactive Pop-Punk History E-Zine</p>
+
+      <nav class="zineNav">
+        <ul>
+          <li><a href="#historySection">HISTORY</a></li>
+          <li><a href="#bandsSection">BIOS</a></li>
+          <li><a href="#gallerySection">IMAGES</a></li>
+          <li><a href="#subscribeSection">SUBSCRIBE</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero section -->
+      <section class="heroBanner">
+        <h2>[!] PUNK IS DEAD. LONG LIVE PUNK.</h2>
+        <p>Three chords, DIY flyers, basement shows, and photocopied manifestos. Click through the timeline below to see how suburban boredom turned into a huge music scene.</p>
+      </section>
+
+      <!-- Timeline section -->
+      <section id="historySection" class="zineSection">
+        <h2 class="sectionStamp">SCENE FLASHPOINTS</h2>
+        <p class="sectionIntro">Click a button below to read about each era:</p>
+
+        <!-- Timeline buttons controlled by JS -->
+        <div class="timelineControls">
+          <button class="timelineBtn active" data-era="bayArea">1987: BAY AREA (924 GILMAN)</button>
+          <button class="timelineBtn" data-era="soCal">1989: SOCAL SKATE PUNK</button>
+          <button class="timelineBtn" data-era="newYork">1991: NY / EAST COAST</button>
+          <button class="timelineBtn" data-era="breakout">1994: MAINSTREAM EXPLOSION</button>
+        </div>
+
+        <!-- Timeline Card 1: Bay Area (Visible by default) -->
+        <div id="timelineBayArea" class="zineCard timelineOutput">
+          <h3>1987 // 924 GILMAN STREET (BERKELEY, CA)</h3>
+          <p class="metaTag">SCENE: BAY AREA // LABEL: LOOKOUT! RECORDS</p>
+          <p>An all-ages, volunteer-run club that banned major labels and fighting. Bands like Operation Ivy, Crimpshrine, and Green Day started a melodic, personal style of punk fueled by cheap coffee and photocopied lyric sheets.</p>
+        </div>
+
+        <!-- Timeline Card 2: SoCal Skate Punk -->
+        <div id="timelineSoCal" class="zineCard timelineOutput" style="display: none;">
+          <h3>1989 // SOCAL SKATE PUNK (HERMOSA BEACH, CA)</h3>
+          <p class="metaTag">SCENE: SOUTHERN CALIFORNIA // LABEL: EPITAPH RECORDS</p>
+          <p>Fast tempos, melodic harmonies, and skate video soundtracks took over backyard parties from Orange County to Hermosa Beach. Bands like Pennywise, Bad Religion, and The Offspring brought high-speed energy and DIY Epitaph releases to skateparks everywhere.</p>
+        </div>
+
+        <!-- Timeline Card 3: NY / East Coast -->
+        <div id="timelineNewYork" class="zineCard timelineOutput" style="display: none;">
+          <h3>1991 // NY &amp; EAST COAST UNDERGROUND (NYC / NJ)</h3>
+          <p class="metaTag">SCENE: EAST COAST // CLUB: ABC NO RIO</p>
+          <p>While the West Coast leaned into sunny hooks, New York and New Jersey bands mixed Ramones-style 3-chord speed with raw, emotional lyrics. DIY venues like ABC No Rio and basement shows in New Brunswick kept the scene grounded in zine trading and 7-inch vinyl.</p>
+        </div>
+
+        <!-- Timeline Card 4: 1994 Mainstream Explosion -->
+        <div id="timelineBreakout" class="zineCard timelineOutput" style="display: none;">
+          <h3>1994 // THE MAINSTREAM EXPLOSION</h3>
+          <p class="metaTag">SCENE: NATIONAL // MILESTONES: DOOKIE &amp; SMASH</p>
+          <p>Everything changed when Green Day's <em>Dookie</em> and The Offspring's <em>Smash</em> hit MTV and radio rotation. Overnight, a sound built in cramped clubs and Kinko's zines became massive, sparking huge debates in the underground over selling out versus DIY roots.</p>
+        </div>
+      </section>
+
+      <!-- Band info section -->
+      <section id="bandsSection" class="zineSection">
+        <h2 class="sectionStamp">BAND PROFILES</h2>
+
+        <div class="zineGrid">
+          <!-- Band 1 -->
+          <div class="zineCard">
+            <h3>DESCENDENTS</h3>
+            <p class="metaTag">MANHATTAN BEACH, CA // EST. 1977</p>
+            <p>Basically the blueprint for pop-punk. Milo Aukerman sang about coffee, crushes, and suburban boredom instead of politics, proving fast punk songs could still have catchy hooks.</p>
+            <div class="bandExtra" id="extraDescendents" style="display: none;">
+              <hr>
+              <p><strong>Key Release:</strong> <em>Milo Goes to College</em> (1982)</p>
+              <p><strong>Zine Note:</strong> Drummer Bill Stevenson also produced records for Black Flag, NOFX, and Rise Against.</p>
+            </div>
+            <button class="zineBtn bandDetailBtn" data-band="Descendents">READ MORE +</button>
+          </div>
+
+          <!-- Band 2 -->
+          <div class="zineCard">
+            <h3>JAWBREAKER</h3>
+            <p class="metaTag">NEW YORK / SAN FRANCISCO // EST. 1986</p>
+            <p>Mixed gritty East Coast punk with Bay Area melody. Blake Schwarzenbach's lyrics set a new bar for honest storytelling in the underground scene.</p>
+            <div class="bandExtra" id="extraJawbreaker" style="display: none;">
+              <hr>
+              <p><strong>Key Release:</strong> <em>24 Hour Revenge Therapy</em> (1994)</p>
+              <p><strong>Zine Note:</strong> Recorded with Steve Albini in Chicago; became a huge influence on emo and pop-punk bands.</p>
+            </div>
+            <button class="zineBtn bandDetailBtn" data-band="Jawbreaker">READ MORE +</button>
+          </div>
+
+          <!-- Band 3 -->
+          <div class="zineCard">
+            <h3>SCREECHING WEASEL</h3>
+            <p class="metaTag">CHICAGO / MIDWEST // EST. 1986</p>
+            <p>Pure Ramones-style buzzsaw guitars. They kept the 3-chord tradition going through basement tours, 7-inch records, and self-published zines.</p>
+            <div class="bandExtra" id="extraWeasel" style="display: none;">
+              <hr>
+              <p><strong>Key Release:</strong> <em>My Brain Hurts</em> (1991)</p>
+              <p><strong>Zine Note:</strong> Released on Lookout! Records and wrote regular columns for Maximumrocknroll zine.</p>
+            </div>
+            <button class="zineBtn bandDetailBtn" data-band="Weasel">READ MORE +</button>
+          </div>
+
+          <!-- Band 4 -->
+          <div class="zineCard">
+            <h3>THE MISFITS</h3>
+            <p class="metaTag">LODI, NJ // EST. 1977</p>
+            <p>Mixed 1950s doo-wop melodies and B-movie horror imagery with fast hardcore speed. Their catchy sing-along choruses and DIY Plan 9 vinyl releases became huge DNA for 90s pop-punk.</p>
+            <div class="bandExtra" id="extraMisfits" style="display: none;">
+              <hr>
+              <p><strong>Key Release:</strong> <em>Walk Among Us</em> (1982)</p>
+              <p><strong>Zine Note:</strong> The Crimson Ghost skull logo became one of the most xeroxed icons in punk zine history.</p>
+            </div>
+            <button class="zineBtn bandDetailBtn" data-band="Misfits">READ MORE +</button>
+          </div>
+
+          <!-- Band 5 -->
+          <div class="zineCard">
+            <h3>BAD RELIGION</h3>
+            <p class="metaTag">LOS ANGELES, CA // EST. 1980</p>
+            <p>Defined the SoCal melodic hardcore sound with rapid-fire drums, multi-part vocal harmonies, and sharp lyrics. Guitarist Brett Gurewitz also founded Epitaph Records.</p>
+            <div class="bandExtra" id="extraBadReligion" style="display: none;">
+              <hr>
+              <p><strong>Key Release:</strong> <em>Suffer</em> (1988)</p>
+              <p><strong>Zine Note:</strong> <em>Suffer</em> revitalized the entire Southern California underground skate-punk scene.</p>
+            </div>
+            <button class="zineBtn bandDetailBtn" data-band="BadReligion">READ MORE +</button>
+          </div>
+
+          <!-- Band 6 -->
+          <div class="zineCard">
+            <h3>GREEN DAY</h3>
+            <p class="metaTag">EAST BAY, CA // EST. 1987</p>
+            <p>Came straight out of the 924 Gilman Street DIY scene with infectious three-chord hooks and slacker anthems, eventually taking Bay Area pop-punk to the global mainstream.</p>
+            <div class="bandExtra" id="extraGreenDay" style="display: none;">
+              <hr>
+              <p><strong>Key Release:</strong> <em>Kerplunk!</em> (1991) &amp; <em>Dookie</em> (1994)</p>
+              <p><strong>Zine Note:</strong> Released early 7-inches and albums on Lookout! Records before signing to Reprise.</p>
+            </div>
+            <button class="zineBtn bandDetailBtn" data-band="GreenDay">READ MORE +</button>
+          </div>
+
+          <!-- Band 7 -->
+          <div class="zineCard">
+            <h3>GO!</h3>
+            <p class="metaTag">NEW YORK CITY, NY // EST. 1989</p>
+            <p>Fast, furious, and fiercely DIY Lower East Side hardcore-punk led by vocalist Mike Bullshit. Known for hyper-short songs, inclusive politics, and constant zine trading.</p>
+            <div class="bandExtra" id="extraGo" style="display: none;">
+              <hr>
+              <p><strong>Key Release:</strong> <em>Your Power Means Nothing</em> 7" (1990)</p>
+              <p><strong>Zine Note:</strong> Regular staples at ABC No Rio Saturday matinees and international tape-trading networks.</p>
+            </div>
+            <button class="zineBtn bandDetailBtn" data-band="Go">READ MORE +</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Photo gallery section -->
+      <section id="gallerySection" class="zineSection">
+        <h2 class="sectionStamp">PHOTOCOPIED ARCHIVE</h2>
+
+        <!-- Filter buttons -->
+        <div class="filterBar">
+          <button class="filterBtn active" data-filter="all">ALL</button>
+          <button class="filterBtn" data-filter="bayArea">BAY AREA</button>
+          <button class="filterBtn" data-filter="soCal">SOCAL</button>
+          <button class="filterBtn" data-filter="newYork">NEW YORK</button>
+        </div>
+
+        <div class="zineGrid galleryGrid">
+          <figure class="zineCard galleryItem" data-scene="bayArea">
+            <img src="assets/images/gilman-flyer.jpg" alt="1992 Green Day concert flyer for 924 Gilman Street" class="xeroxImg">
+            <figcaption><strong>FIG 01.</strong> Feb. 14, 1992 924 Gilman St. show flyer, Berkeley, CA. Image courtesy of GreenDay.fm.</figcaption>
+          </figure>
+
+          <figure class="zineCard galleryItem" data-scene="soCal">
+            <img src="assets/images/socal-skate.jpg" alt="1982 Hollywood Palladium punk concert flyer for Circle Jerks, Bad Religion, and Minor Threat" class="xeroxImg">
+            <figcaption><strong>FIG 02.</strong> Concert flyer for Circle Jerks, Bad Religion, Minor Threat, and others at the Hollywood Palladium (Aug. 6, 1982). Image via Rock and Roll Globe.</figcaption>
+          </figure>
+
+          <figure class="zineCard galleryItem" data-scene="newYork">
+            <img src="assets/images/ny-zine-spread.jpg" alt="1990 ABC No Rio punk concert flyer for Jawbreaker and Filth" class="xeroxImg">
+            <figcaption><strong>FIG 03.</strong> Concert flyer for Citizens Arrest, Go!, Filth, and Jawbreaker at ABC No Rio, New York (June 30, 1990). Image via Instagram.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Subscribe form section -->
+      <section id="subscribeSection" class="zineSection">
+        <div class="zineCard subBox">
+          <h2 id="subHeading">JOIN THE MAILING LIST</h2>
+          <p>Drop your email below to get notified when Issue #02 is printed.</p>
+          <form id="distroForm" class="distroForm">
+            <input type="email" id="readerEmail" name="readerEmail" placeholder="you@email.com" required>
+            <button type="submit" class="zineBtn">SIGN UP</button>
+          </form>
+          <p id="formFeedback" class="formFeedback"></p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="siteFooter">
+      <p>PRINTED BY THE FRONT-END CLASS OF 2026 // NO FUTURE FOR BACKENDS</p>
+    </footer>
+
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
