@@ -2,8 +2,6 @@
 
 An interactive, 1990s DIY photocopied fanzine-inspired website exploring the history, scenes, bands, and flyers of underground and pop-punk music—from Berkeley's 924 Gilman Street and Southern California skate punk to New York's ABC No Rio and the 1994 mainstream breakout.
 
-## Live Demo & Repository
-* **Live Demo:** `https://morr0361-source.github.io/still-repeating/`
 * **GitHub Repository:** `https://github.com/morr0361-source/still-repeating/`
 
 ## Folder Structure
